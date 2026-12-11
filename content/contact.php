@@ -1,0 +1,2 @@
+<!-- Kontaktné údaje neobsahujú súkromné telefónne číslo. -->
+<section><h2 class="h4">Ales Jandera</h2><p>Autor projektu o predikčných analýzach. Správu môžeš poslať na <a href="mailto:ales.jandera@example.com">ales.jandera@example.com</a>.</p></section>
